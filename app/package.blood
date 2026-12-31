@@ -1,0 +1,5 @@
+Package {
+    name: "starter_lab"
+    version: "0.1.0"
+    entry: "starter_lab.main"
+}

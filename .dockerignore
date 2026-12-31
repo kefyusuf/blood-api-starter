@@ -1,0 +1,8 @@
+# Keep the build context limited to the current learning sources and verifier.
+**
+!Dockerfile
+!app/
+!app/package.blood
+!app/main.blood
+!scripts/
+!scripts/verify-container.sh
