@@ -1,0 +1,13 @@
+namespace starter_lab
+
+pub fn startup_message() -> str {
+    "blood-api-starter: started\n"
+}
+
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+    std.sys.Stdio.write_out(startup_message())?
+}
+
+test "startup message identifies the application" {
+    assert startup_message() == "blood-api-starter: started\n"
+}
