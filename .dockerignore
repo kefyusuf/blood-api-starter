@@ -1,4 +1,4 @@
-# Keep the build context limited to the current learning sources and verifier.
+# Keep the build context limited to the current sources and verifier.
 **
 !Dockerfile
 !app/

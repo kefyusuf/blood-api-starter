@@ -1,8 +1,8 @@
 ## Issue
 Closes #
 
-## Learning objective
-What concept does this demonstrate, why, and when would it be appropriate?
+## Purpose
+What problem does this solve, and why now?
 
 ## Changes and alternatives
 What was changed? What was deliberately not added?
@@ -13,9 +13,6 @@ What was changed? What was deliberately not added?
 - [ ] Exact commands/results and environment recorded
 - [ ] Limitations / not-run checks identified
 - [ ] No real data, secrets or unintended network access
-
-## Review exercise
-What should the reviewer try or explain independently?
 
 ## Merge
 Owner review required. Do not auto-merge.

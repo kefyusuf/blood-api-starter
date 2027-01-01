@@ -10,13 +10,13 @@ RUN mkdir -p /opt/blood \
     && tar --no-same-owner -xzf /tmp/blood.tar.gz -C /opt/blood \
     && rm /tmp/blood.tar.gz \
     && test -x /opt/blood/blood && test -s /opt/blood/std-store/sysroot.k2
-ENV PATH="/opt/blood:${PATH}" BLOOD_CPU=generic HOME=/home/learner
-RUN useradd --create-home --uid 10001 learner \
-    && mkdir -p /home/learner/project \
-    && chown 10001:10001 /home/learner/project
-USER learner
-WORKDIR /home/learner
+ENV PATH="/opt/blood:${PATH}" BLOOD_CPU=generic HOME=/home/app
+RUN useradd --create-home --uid 10001 app \
+    && mkdir -p /home/app/project \
+    && chown 10001:10001 /home/app/project
+USER app
+WORKDIR /home/app
 RUN blood --version
-COPY --chown=10001:10001 app/package.blood app/main.blood /home/learner/project/
+COPY --chown=10001:10001 app/package.blood app/main.blood /home/app/project/
 COPY scripts/verify-container.sh /usr/local/bin/verify-blood
-WORKDIR /home/learner/project
+WORKDIR /home/app/project

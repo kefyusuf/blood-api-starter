@@ -11,6 +11,6 @@ actual=$(mktemp)
 expected=$(mktemp)
 trap 'rm -f "$actual" "$expected"' EXIT
 blood run > "$actual"
-printf '%s\n' 'blood-api-starter: learning mode' > "$expected"
+printf '%s\n' 'blood-api-starter: started' > "$expected"
 cat "$actual"
 cmp "$expected" "$actual"

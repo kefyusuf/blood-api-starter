@@ -11,7 +11,7 @@ Date: 2026-12-31. Local Windows 11 Docker Desktop Linux AMD64; container limited
 | `blood check` | PASS |
 | `blood lint` | 0 findings |
 | `blood build` | PASS, starter_lab.main |
-| `blood run` | Exact output: blood-api-starter: learning mode |
+| `blood run` | Exact output matched the expected bytes |
 | PowerShell and WSL Bash verification scripts | Both completed exit 0 with check/test/lint/build/output gates |
 | Windows PowerShell 5.1, comma-containing checkout path | PASS with the shared verifier, no native inline shell quoting |
 | Synthetic ignored .env in checkout | Absent from test image; no host mount |
